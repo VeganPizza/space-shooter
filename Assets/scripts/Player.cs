@@ -24,7 +24,7 @@ public class Player : MonoBehaviour
 
     private bool _ShieldEnabled = false;
     [SerializeField]
-    private GameObject _shield;
+    private GameObject _shieldVisualizer;
 
     [SerializeField]
     private int _score;
@@ -93,7 +93,7 @@ public class Player : MonoBehaviour
         if (_ShieldEnabled == true)
         {
             _ShieldEnabled = false;
-            _shield.SetActive(false);
+            _shieldVisualizer.SetActive(false);
             return;
         }
         else { 
@@ -139,7 +139,7 @@ public class Player : MonoBehaviour
     public void SetShield()
     {
         _ShieldEnabled = true;
-        _shield.SetActive(true);
+        _shieldVisualizer.SetActive(true);
         //StartCoroutine(resetShield());
     }
 
